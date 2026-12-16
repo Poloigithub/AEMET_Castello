@@ -37,6 +37,6 @@ Año      Días  Cobertura
 2023        5      100%
 2024        2      100%
 2025        9      100%
-2026       11       92%
+2026       11       95%
 
 CSV guardado en resultados/tmax35/datos.csv
